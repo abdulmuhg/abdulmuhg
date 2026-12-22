@@ -1,6 +1,6 @@
 ### Hi, I'm Abdul 👋
 
-Senior Android Engineer in Bandung, Indonesia, with 5+ years of Kotlin. I build restaurant self-ordering kiosks: payment terminal integrations, receipt printers and hardware protocols, with Jetpack Compose and Kotlin Multiplatform on top. I focus on reliable products, clean architecture and smooth user experiences.
+Software Engineer with 5+ years of Android development in Kotlin. I build restaurant self-ordering kiosks: payment terminal integrations, receipt printers and hardware protocols, with Jetpack Compose and Kotlin Multiplatform on top. I focus on reliable products, clean architecture and smooth user experiences.
 
 Outside work I ship small side projects and run them myself on a VPS: a SaaS, a Discord bot, my portfolio and a few small games.
 
